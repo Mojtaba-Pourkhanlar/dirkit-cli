@@ -1,0 +1,7 @@
+{
+  "architecture": "feature-based",
+  "baseDir": "src",
+  "fileMode": "index",
+  "typescript": true,
+  "featureStructure": ["components", "hooks", "services", "types"]
+}

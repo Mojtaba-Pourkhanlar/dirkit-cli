@@ -1,0 +1,43 @@
+{
+  "name": "dirkit-cli",
+  "version": "1.0.1",
+  "description": "Directory Creation Tool",
+  "type": "module",
+  "bin": {
+    "dirkit-cli": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --clean",
+    "dev": "npm run build && node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mojtaba-Pourkhanlar/dirkit-cli.git"
+  },
+  "keywords": [
+    "cli",
+    "scaffold",
+    "directory",
+    "architecture",
+    "nextjs",
+    "vite"
+  ],
+  "author": "Mojtaba Pourkhanlar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Mojtaba-Pourkhanlar/dirkit-cli/issues"
+  },
+  "homepage": "https://github.com/Mojtaba-Pourkhanlar/dirkit-cli#readme",
+  "dependencies": {
+    "@clack/prompts": "^1.9.1",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
